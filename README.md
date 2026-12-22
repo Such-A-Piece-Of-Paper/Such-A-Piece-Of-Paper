@@ -11,7 +11,7 @@ style="max-height: 300px; position: fixed; right: 10px; bottom: 10px; img: 100;"
 title="art by ARTIST CREDIT"
 class="tool tipster hidden-sm-down">
 
-<img src="INFINITY ON HIGH RECORD" 
+<img src="https://raw.githubusercontent.com/Such-A-Piece-Of-Paper/super-duper-umbrella/refs/heads/main/spinning-cd-1x1.gif" 
 style="max-height: 300px; position: fixed; right: 10px; bottom: 10px; img: 100;"
 title="art by ARTIST CREDIT"
 class="tooltipster hidden-sm-down">
