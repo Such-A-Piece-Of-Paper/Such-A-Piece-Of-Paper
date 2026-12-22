@@ -6,7 +6,7 @@
 
 
 
- <img src="PANIC! AT THE DISCO RECORD" 
+ <img src="https://github.com/Such-A-Piece-Of-Paper/super-duper-umbrella/blob/main/spinning-cd-1x1%20(1).gif?raw=true" 
 style="max-height: 300px; position: fixed; right: 10px; bottom: 10px; img: 100;"
 title="art by ARTIST CREDIT"
 class="tool tipster hidden-sm-down">
